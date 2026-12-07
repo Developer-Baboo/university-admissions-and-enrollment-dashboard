@@ -1,0 +1,9 @@
+step,rows_affected,detail
+raw rows loaded,27480,
+duplicate application_id removed,218,
+province values standardised,817,trim + case + typo map
+gender values standardised,6,'M' -> 'Male'
+null test_score kept as NULL,190,not imputed
+null prior_percentage kept as NULL,136,not imputed
+logic anomalies quarantined,5,enrolled without accepted offer; see quarantined_anomalies.csv
+clean rows written,27257,

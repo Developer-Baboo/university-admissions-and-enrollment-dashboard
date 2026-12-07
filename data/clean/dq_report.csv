@@ -1,0 +1,10 @@
+source,check,value,status
+MySQL,row count > 0,27257.0,PASS
+MySQL,duplicate application_id,0.0,PASS
+MySQL,nulls in key / flag columns,0.0,PASS
+MySQL,orphan program_id (no dim_program match),0.0,PASS
+MySQL,funnel logic violated (enrolled > accepted > offered),0.0,PASS
+MySQL,test_score outside 0-100,0.0,PASS
+MySQL,"null test_score (% of rows, threshold 2%)",0.7,PASS
+MySQL,unexpected province values,0.0,PASS
+MySQL,program-years where enrolled > seats,0.0,PASS

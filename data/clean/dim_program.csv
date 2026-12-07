@@ -1,0 +1,11 @@
+program_id,program_name,department,degree_level,seats
+1,BS Computer Science,Computer Science,Undergraduate,120
+2,BS Software Engineering,Computer Science,Undergraduate,80
+3,BS Data Science,Computer Science,Undergraduate,60
+4,BBA,Business Administration,Undergraduate,160
+5,BS Accounting & Finance,Business Administration,Undergraduate,100
+6,BS Economics,Economics & Social Sciences,Undergraduate,70
+7,BS Social Sciences,Economics & Social Sciences,Undergraduate,60
+8,MBA,Business Administration,Graduate,90
+9,MS Computer Science,Computer Science,Graduate,40
+10,MS Data Science,Computer Science,Graduate,40
